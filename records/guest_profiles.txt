@@ -1,0 +1,89 @@
+RESEARCH FACILITY 17
+TEMPORARY GUEST REGISTRY
+----------------------------------------
+
+The following four individuals were present inside the facility when the security alert was triggered.
+
+All identification documents were verified during initial processing.
+
+Some records remain incomplete.
+
+----------------------------------------
+GUEST 1
+----------------------------------------
+
+Name: Daniel Mercer
+Age: 29
+Occupation: Mechanical Engineer
+Nationality: British
+Arrival Time: 00:48
+Declared Purpose: Technical consultation
+
+Notes:
+Guest appeared tense during questioning.
+No prior security incidents were found.
+Identity documents were verified.
+
+----------------------------------------
+GUEST 2
+----------------------------------------
+
+Name: Elena Moretti
+Age: 32
+Occupation: Medical Researcher
+Nationality: Italian
+Arrival Time: 00:53
+Declared Purpose: Research meeting
+
+Notes:
+Guest became emotional during questioning.
+Medical credentials were verified.
+No irregularities were found in the identification documents.
+
+----------------------------------------
+GUEST 3
+----------------------------------------
+
+Name: Adrian Cole
+Age: 27
+Occupation: Data Analyst
+Nationality: Canadian
+Arrival Time: 01:06
+Declared Purpose: Systems audit
+
+Notes:
+Guest remained unusually calm during questioning.
+Employment history was partially verified.
+Several sections of the access record are missing.
+
+----------------------------------------
+GUEST 4
+----------------------------------------
+
+Name: Claire Bennett
+Age: 41
+Occupation: Legal Consultant
+Nationality: French
+Arrival Time: 01:14
+Declared Purpose: Contract review
+
+Notes:
+Guest cooperated fully with security personnel.
+Identification documents were verified.
+No previous access to Facility 17 was recorded.
+
+----------------------------------------
+ARCHIVE NOTE
+----------------------------------------
+
+Names can be misleading.
+
+Descriptions can be incomplete.
+
+Numbers are usually more reliable.
+
+When a word becomes important, its size may tell you where to look next.
+
+----------------------------------------
+END OF RECORD
+----------------------------------------

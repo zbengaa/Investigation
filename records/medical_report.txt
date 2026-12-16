@@ -1,0 +1,94 @@
+RESEARCH FACILITY 17
+MEDICAL SCREENING REPORT
+----------------------------------------
+
+Screening Date: 15 December 2026
+Location: Medical Unit B
+Examiner: Dr. M. Hayes
+
+All four guests underwent a basic medical examination following the security incident.
+
+Measurements were taken under identical conditions.
+
+----------------------------------------
+GUEST 1 — DANIEL MERCER
+----------------------------------------
+
+Body Temperature: 36.8 °C
+Resting Pulse: 82 bpm
+Blood Oxygen: 98 %
+Blood Pressure: 124 / 79 mmHg
+Blood Type: O+
+
+Medical Notes:
+Elevated stress response.
+No significant abnormalities detected.
+
+----------------------------------------
+GUEST 2 — ELENA MORETTI
+----------------------------------------
+
+Body Temperature: 37.1 °C
+Resting Pulse: 91 bpm
+Blood Oxygen: 97 %
+Blood Pressure: 131 / 84 mmHg
+Blood Type: A+
+
+Medical Notes:
+Pulse slightly elevated.
+Patient was visibly distressed during examination.
+
+----------------------------------------
+GUEST 3 — ADRIAN COLE
+----------------------------------------
+
+Body Temperature: 35.6 °C
+Resting Pulse: 48 bpm
+Blood Oxygen: 100 %
+Blood Pressure: 109 / 68 mmHg
+Blood Type: AB-
+
+Medical Notes:
+Measurements repeated twice.
+
+Results remained unchanged.
+
+Guest reported feeling normal and denied dizziness, fatigue or discomfort.
+
+----------------------------------------
+GUEST 4 — CLAIRE BENNETT
+----------------------------------------
+
+Body Temperature: 36.7 °C
+Resting Pulse: 76 bpm
+Blood Oxygen: 99 %
+Blood Pressure: 118 / 74 mmHg
+Blood Type: B+
+
+Medical Notes:
+No significant abnormalities detected.
+
+----------------------------------------
+REFERENCE VALUES
+----------------------------------------
+
+Typical body temperature:
+36.5 °C – 37.5 °C
+
+Typical resting pulse:
+60 – 100 bpm
+
+Typical blood oxygen:
+95 % – 100 %
+
+----------------------------------------
+MEDICAL UNIT COMMENT
+----------------------------------------
+
+A result outside the expected range does not necessarily indicate an abnormal condition.
+
+Interpret measurements together.
+
+----------------------------------------
+END OF REPORT
+----------------------------------------
